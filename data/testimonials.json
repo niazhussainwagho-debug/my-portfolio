@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Sample testimonial",
+    "role": "Replace with a real client or collaborator",
+    "photo": "/images/testimonial-placeholder.svg",
+    "rating": 5,
+    "review": "This is sample content for the testimonial slider. Replace it with a genuine review and the person's permission before publishing."
+  },
+  {
+    "name": "Sample collaborator",
+    "role": "Placeholder review",
+    "photo": "/images/testimonial-placeholder.svg",
+    "rating": 5,
+    "review": "The slider loads its content from the backend. Add a real, approved testimonial here when one is available."
+  }
+]

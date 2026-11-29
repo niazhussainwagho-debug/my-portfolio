@@ -1,0 +1,32 @@
+[
+  {
+    "icon": "</>",
+    "title": "Front-End Development",
+    "description": "Responsive, accessible interfaces built with clean HTML, CSS, and JavaScript."
+  },
+  {
+    "icon": "{ }",
+    "title": "Back-End Development",
+    "description": "Practical server-side features and APIs built with Node.js and Express."
+  },
+  {
+    "icon": "W",
+    "title": "WordPress / WooCommerce",
+    "description": "Flexible websites and online stores tailored to a brand and its customers."
+  },
+  {
+    "icon": "DB",
+    "title": "Database Management",
+    "description": "Organized data structures that keep application information consistent and useful."
+  },
+  {
+    "icon": "↗",
+    "title": "E-commerce Development",
+    "description": "Shopping experiences designed to make browsing and purchasing straightforward."
+  },
+  {
+    "icon": "▣",
+    "title": "Responsive Web Design",
+    "description": "Layouts that adapt smoothly across mobile, tablet, and desktop screens."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Sukkur Area Office Website",
+    "category": "Web Development · Next.js",
+    "description": "A live area office website sharing local information through a modern, responsive experience.",
+    "url": "https://sukkur-area-office-5405.vercel.app/",
+    "label": "Live project"
+  },
+  {
+    "name": "Shahi_Itr",
+    "category": "E-commerce · WooCommerce",
+    "description": "A placeholder concept for an online perfume store with product browsing and a smooth shopping journey.",
+    "url": "",
+    "label": "Concept"
+  },
+  {
+    "name": "Smart Campus Assistant",
+    "category": "Education · Student Project",
+    "description": "A placeholder for a campus helper that makes useful university information easier to find.",
+    "url": "",
+    "label": "Coming soon"
+  },
+  {
+    "name": "Campus Connect",
+    "category": "Community · Web App",
+    "description": "A placeholder concept for helping students discover campus events, clubs, and announcements.",
+    "url": "",
+    "label": "Coming soon"
+  },
+  {
+    "name": "Personal Portfolio",
+    "category": "Frontend · Responsive Design",
+    "description": "A personal portfolio showcasing projects, skills, and a working contact API.",
+    "url": "",
+    "label": "In progress"
+  },
+  {
+    "name": "Task Manager",
+    "category": "Productivity · Web App",
+    "description": "A placeholder for a simple task-planning experience with clear priorities and progress.",
+    "url": "",
+    "label": "Coming soon"
+  },
+  {
+    "name": "Local Business Website",
+    "category": "Small Business · Web Design",
+    "description": "A placeholder for a clean, mobile-friendly website concept for a local business.",
+    "url": "",
+    "label": "Coming soon"
+  },
+  {
+    "name": "Learning Journal",
+    "category": "Personal · Web App",
+    "description": "A placeholder for a simple space to collect learning notes and track new skills.",
+    "url": "",
+    "label": "Coming soon"
+  }
+]

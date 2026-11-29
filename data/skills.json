@@ -1,0 +1,32 @@
+[
+  {
+    "icon": "5",
+    "name": "HTML",
+    "description": "Semantic page structure and accessible content."
+  },
+  {
+    "icon": "#",
+    "name": "CSS",
+    "description": "Responsive layouts, thoughtful details, and motion."
+  },
+  {
+    "icon": "JS",
+    "name": "JavaScript",
+    "description": "Interactive browser experiences and API integration."
+  },
+  {
+    "icon": "N",
+    "name": "Node.js",
+    "description": "Server-side JavaScript and REST API development."
+  },
+  {
+    "icon": "▲",
+    "name": "Next.js",
+    "description": "Modern React framework for production web applications."
+  },
+  {
+    "icon": "W",
+    "name": "WordPress",
+    "description": "Content-managed websites and WooCommerce stores."
+  }
+]

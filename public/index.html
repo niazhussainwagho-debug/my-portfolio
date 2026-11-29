@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07060b">
+    <meta name="description" content="Niaz Hussain Wagho — Full Stack Developer and BS IT student at the University of Sindh, Jamshoro.">
+    <title>Niaz Hussain Wagho | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Portfolio home">Portfolio<span class="accent-text">.</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-menu" id="primary-navigation">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#portfolio">Portfolio</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#service">Service</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#certifications">Certifications</a>
+          <a class="nav-link" href="#testimonials">Testimonials</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="status-dot"></span> BS IT student · University of Sindh</p>
+            <h1>Hi, I'm <span class="accent-text">Niaz Hussain Wagho.</span></h1>
+            <h2 class="hero-role">Full Stack Developer</h2>
+            <p class="hero-description">I build useful, responsive web experiences — from polished frontends to practical backends. I’m studying BS IT at the University of Sindh, Jamshoro, and always growing my skills.</p>
+            <div class="hero-actions">
+              <a class="button button-outline" href="/api/cv">Download CV <span aria-hidden="true">↓</span></a>
+              <a class="button button-primary" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="hero-location">⌖ <span>Jamshoro, Sindh, Pakistan</span></p>
+          </div>
+          <div class="hero-profile reveal">
+            <div class="hero-visual">
+              <div class="portrait-glow"></div>
+              <div class="portrait-orbit" aria-hidden="true">
+                <span class="orbit-satellite orbit-satellite-amber"><i></i></span>
+                <span class="orbit-satellite orbit-satellite-blue"><i></i></span>
+              </div>
+              <div class="portrait-ring">
+                <div class="portrait-frame">
+                  <img class="hero-portrait" src="/images/niaz-hussain-wagho.png" alt="Niaz Hussain Wagho">
+                </div>
+              </div>
+              <div class="portrait-sparkles" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="social-rail" aria-label="Social profiles">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.2 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM3.4 9h3.7v11.6H3.4V9Zm5.9 0h3.5v1.6h.1c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.5v6.4h-3.7v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8H9.3V9Z"/></svg>
+              </a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.6 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.6V3.9c-.3 0-1.2-.1-2.4-.1-2.3 0-3.9 1.4-3.9 4.1V10H8v3h2.5v8h3.1Z"/></svg>
+              </a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.7" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#portfolio">Scroll to explore <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="section portfolio-section" id="portfolio">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected work</p>
+            <h2>My <span class="accent-text">Portfolio</span></h2>
+            <span class="heading-line"></span>
+            <p>Projects, concepts, and things I’m building along the way.</p>
+          </div>
+          <div class="projects-grid" id="projects-grid" aria-live="polite">
+            <p class="loading-note">Loading projects…</p>
+          </div>
+          <div class="section-action">
+            <button class="button button-outline" id="view-all-projects" type="button" hidden>View All</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="container about-layout">
+          <div class="about-visual reveal">
+            <div class="about-frame" aria-hidden="true"></div>
+            <div class="about-photo-frame">
+              <img src="/images/niaz-hussain-wagho.png" alt="Portrait of Niaz Hussain Wagho">
+            </div>
+            <span class="about-tag">Curious by nature. Always building.</span>
+          </div>
+          <div class="about-copy reveal">
+            <p class="eyebrow">A little about me</p>
+            <h2>About <span class="accent-text">me</span></h2>
+            <span class="heading-line"></span>
+            <p>I’m Niaz Hussain Wagho, a Full Stack Developer and BS IT student at the University of Sindh, Jamshoro. I enjoy turning ideas into approachable, useful websites and learning how every layer of an application works.</p>
+            <p>My toolkit includes HTML, CSS, JavaScript, Node.js, Next.js, and WordPress/WooCommerce. I’m building hands-on experience through student and personal projects.</p>
+            <a class="button button-primary" href="#contact">Contact Me <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section service-section" id="service">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">What I can help with</p>
+            <h2>My <span class="accent-text">Service</span></h2>
+            <span class="heading-line"></span>
+            <p>Thoughtful web solutions for ideas at every stage.</p>
+          </div>
+          <div class="services-grid" id="services-grid" aria-live="polite">
+            <p class="loading-note">Loading services…</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">My growing toolkit</p>
+            <h2>My <span class="accent-text">Skills</span></h2>
+            <span class="heading-line"></span>
+            <p>Technologies I use and continue to explore.</p>
+          </div>
+          <div class="skills-grid" id="skills-grid" aria-live="polite">
+            <p class="loading-note">Loading skills…</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section certifications-section" id="certifications">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Learning &amp; credentials</p>
+            <h2>My <span class="accent-text">Certifications</span></h2>
+            <span class="heading-line"></span>
+            <p>Recognized learning in practical AI skills and applications.</p>
+          </div>
+          <div class="certification-grid">
+            <article class="certification-card reveal">
+              <a class="certification-preview" href="/images/certificates/google-ai-professional-certificate.jpeg" target="_blank" rel="noopener noreferrer" aria-label="View Google AI Professional Certificate full size">
+                <img src="/images/certificates/google-ai-professional-certificate.jpeg" alt="Google AI Professional Certificate from Google and Coursera, showing seven completed courses" loading="lazy">
+                <span class="certification-view">View certificate <span aria-hidden="true">↗</span></span>
+              </a>
+              <div class="certification-content">
+                <span class="certification-issuer">Google × Coursera</span>
+                <h3>Google AI Professional Certificate</h3>
+                <p>Completed seven courses covering AI fundamentals, research, communication, content creation, data analysis, and app building.</p>
+                <time datetime="2026-09-08">September 2026</time>
+              </div>
+            </article>
+            <article class="certification-card reveal">
+              <a class="certification-preview" href="/images/certificates/google-ai-content-creation-certificate.jpeg" target="_blank" rel="noopener noreferrer" aria-label="View AI for Content Creation certificate full size">
+                <img src="/images/certificates/google-ai-content-creation-certificate.jpeg" alt="Google and Coursera certificate for completing AI for Content Creation" loading="lazy">
+                <span class="certification-view">View certificate <span aria-hidden="true">↗</span></span>
+              </a>
+              <div class="certification-content">
+                <span class="certification-issuer">Google × Coursera</span>
+                <h3>AI for Content Creation</h3>
+                <p>Course certificate for applying AI tools to plan, create, and improve content.</p>
+                <time datetime="2026-09-08">September 2026</time>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Kind words</p>
+            <h2>Client <span class="accent-text">Testimonials</span></h2>
+            <span class="heading-line"></span>
+            <p>Reviews are loaded from the portfolio API.</p>
+          </div>
+          <div class="testimonial-slider reveal">
+            <button class="slider-arrow" id="testimonial-prev" type="button" aria-label="Previous testimonial">‹</button>
+            <article class="testimonial-card" id="testimonial-card" aria-live="polite">
+              <p class="loading-note">Loading testimonials…</p>
+            </article>
+            <button class="slider-arrow" id="testimonial-next" type="button" aria-label="Next testimonial">›</button>
+          </div>
+          <div class="slider-dots" id="testimonial-dots" aria-label="Choose a testimonial"></div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Have an idea?</p>
+            <h2>Get In <span class="accent-text">Touch</span></h2>
+            <span class="heading-line"></span>
+            <p>Send a message and let's start a conversation.</p>
+          </div>
+          <div class="contact-layout">
+            <div class="contact-copy reveal">
+              <h3>Let's build something meaningful.</h3>
+              <p>Have a question, a project idea, or want to connect? I’d be happy to hear from you.</p>
+              <a class="contact-email" href="mailto:niazhussainwagho@gmail.com">✉ &nbsp; niazhussainwagho@gmail.com</a>
+              <div class="contact-socials">
+                <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.2 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM3.4 9h3.7v11.6H3.4V9Zm5.9 0h3.5v1.6h.1c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.5v6.4h-3.7v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8H9.3V9Z"/></svg></a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.6 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.6V3.9c-.3 0-1.2-.1-2.4-.1-2.3 0-3.9 1.4-3.9 4.1V10H8v3h2.5v8h3.1Z"/></svg></a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.7" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+              </div>
+            </div>
+            <form class="contact-form reveal" id="contact-form">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" maxlength="100" required>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" minlength="10" maxlength="5000" placeholder="Tell me about your idea…" required></textarea>
+              <button class="button button-primary form-submit" type="submit">Send Message <span aria-hidden="true">↗</span></button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand" href="#home">Portfolio<span class="accent-text">.</span></a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home">Home</a><a href="#portfolio">Portfolio</a><a href="#about">About</a>
+          <a href="#service">Service</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-socials" aria-label="Social profiles">
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.2 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM3.4 9h3.7v11.6H3.4V9Zm5.9 0h3.5v1.6h.1c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.5v6.4h-3.7v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8H9.3V9Z"/></svg></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.6 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.6V3.9c-.3 0-1.2-.1-2.4-.1-2.3 0-3.9 1.4-3.9 4.1V10H8v3h2.5v8h3.1Z"/></svg></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.7" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="current-year"></span> Niaz Hussain Wagho. All rights reserved.</span>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
