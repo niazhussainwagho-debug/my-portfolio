@@ -194,9 +194,13 @@ app.use((error, req, res, next) => {
   return res.status(500).json({ error: "The server could not complete your request." });
 });
 
-app.listen(PORT, () => {
-  console.log(`Portfolio server is running at http://localhost:${PORT}`);
-  if (!process.env.EMAIL_USER || !process.env.EMAIL_PASS) {
-    console.warn("Email is not configured. Add EMAIL_USER and EMAIL_PASS to .env to enable contact email.");
-  }
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Portfolio server is running at http://localhost:${PORT}`);
+    if (!process.env.EMAIL_USER || !process.env.EMAIL_PASS) {
+      console.warn("Email is not configured. Add EMAIL_USER and EMAIL_PASS to .env to enable contact email.");
+    }
+  });
+}
+
+module.exports = app;
