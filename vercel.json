@@ -2,10 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "server.js": {
-      "includeFiles": [
-        "data/**",
-        "public/cv/**"
-      ]
+      "includeFiles": "{data/**,public/cv/**}"
     }
   }
 }
